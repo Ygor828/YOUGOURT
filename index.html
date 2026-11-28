@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Proteína, sabor e praticidade para a sua rotina. Conheça YOUGOURT." />
+    <title>YOUGOURT — Cada YOUGOURT conta</title>
+    <link rel="preconnect" href="https://images.ctfassets.net" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" aria-label="Cabeçalho principal">
+      <button class="icon-button menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-menu">
+        <svg class="menu-glyph" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 12h26M7 20h26M7 28h26" /></svg>
+      </button>
+      <a class="brand" href="#inicio" aria-label="YOUGOURT, início">
+        <span class="brand-wordmark">YOUGOURT</span>
+      </a>
+      <a class="icon-button cart-link" href="#comprar" aria-label="Onde comprar">
+        <svg viewBox="0 0 43 43" aria-hidden="true"><path d="M5 7h4l3.1 20.1a3 3 0 0 0 3 2.5h17.7a3 3 0 0 0 2.9-2.3L39 14H11" /><path d="M15 35a2 2 0 1 0 0 .1M32 35a2 2 0 1 0 0 .1" /></svg>
+      </a>
+    </header>
+
+    <div class="menu-backdrop" hidden></div>
+    <aside class="site-menu" id="site-menu" aria-label="Menu do site" aria-hidden="true">
+      <button class="icon-button menu-close" type="button" aria-label="Fechar menu">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="m10 10 20 20M30 10 10 30" /></svg>
+      </button>
+      <nav>
+        <a href="#inicio">Home</a><a href="#portfolio">Produtos</a><a href="#conteudos">Explore</a>
+        <a href="#programas">The Upgrade</a><a href="#programas">The Push</a><a href="#sobre">Sobre nós</a><a href="#sobre">PROTEAM</a>
+      </nav>
+      <p>PROTEÍNA, SABOR E PRATICIDADE PRA SUA ROTINA.</p>
+    </aside>
+
+    <main id="inicio">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image" src="https://images.ctfassets.net/ea2tosc1qg3k/43DemPGx9XUpBcjRZ5i091/71d89400a9e584ee8284b3061d976c18/yopro-brazil-OOH-Horizontal-kick.jpg?w=1600&amp;q=90&amp;fm=webp" alt="Atleta treinando boxe diante de um fundo vermelho" fetchpriority="high" />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <h1 id="hero-title">CADA<br /><span class="hero-brand-word">YOUGOURT</span><br />CONTA</h1>
+        <p class="hero-subtitle">PROTEÍNA, SABOR E PRATICIDADE PRA SUA ROTINA.</p>
+        <a class="hero-scroll" href="#objetivos" aria-label="Ir para seus objetivos"><span></span></a>
+      </section>
+
+      <section class="goals" id="objetivos" aria-labelledby="goals-title">
+        <div class="goals-inner">
+          <h2 id="goals-title">DEFINA SEU OBJETIVO</h2>
+          <div class="goal-list" role="list" aria-label="Escolha um objetivo">
+            <button class="goal-card" data-goal="resistencia" type="button" role="listitem">
+              <img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-2LFxFqYKouJEh3rTqaJirs/50bd9ee088907791cf746c01100d2354/Endurance.jpg?w=1140&amp;h=1140&amp;q=90&amp;fm=webp" alt="Atleta treinando resistência ao ar livre" loading="lazy" />
+              <span>MELHORAR MINHA RESISTÊNCIA E ENERGIA</span>
+            </button>
+            <button class="goal-card" data-goal="forma" type="button" role="listitem">
+              <img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-4zEonto2N1Sv1CEOtiGvaN/a560b0dc94854c2f3566d5de61a9bf5c/Trendy_Diet.jpg?w=1140&amp;h=1140&amp;q=90&amp;fm=webp" alt="Atleta se exercitando para ficar em forma" loading="lazy" />
+              <span>MOLDAR MEU CORPO E FICAR EM FORMA</span>
+            </button>
+            <button class="goal-card" data-goal="forca" type="button" role="listitem">
+              <img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-2GAzaiyiG954aGQ7HD2S3M/271866a435947cf2fcd46076f92c341c/Energy_Boost.jpg?w=1140&amp;h=1140&amp;q=90&amp;fm=webp" alt="Atleta em exercício de fortalecimento com bola medicinal" loading="lazy" />
+              <span>CONDICIONAMENTO E FORTALECIMENTO MUSCULAR</span>
+            </button>
+            <button class="goal-card" data-goal="equilibrio" type="button" role="listitem">
+              <img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-4Ahje7w1DCugQXNrJcUynl/7136e8e29a01b78ffaf285a6f5e079fc/Health_Routine.jpg?w=1140&amp;h=1140&amp;q=90&amp;fm=webp" alt="Atleta alongando em um parque" loading="lazy" />
+              <span>TER UM CORPO FORTE E MENTE EQUILIBRADA</span>
+            </button>
+            <button class="goal-card" data-goal="definicao" type="button" role="listitem">
+              <img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-1EmF9oblGXeTT0tqjo3bf0/eedc0a77906d16ddc8e8ea4922cfd6d6/Shapping.jpg?w=1140&amp;h=1140&amp;q=90&amp;fm=webp" alt="Atleta demonstrando força e definição muscular" loading="lazy" />
+              <span>GANHAR FORÇA E DEFINIÇÃO CORPORAL</span>
+            </button>
+          </div>
+          <button class="round-arrow goal-next" type="button" aria-label="Ver próximo objetivo"><span>›</span></button>
+        </div>
+      </section>
+
+      <section class="programs" id="programas" aria-label="Programas YOUGOURT">
+        <div class="program-viewport">
+          <div class="program-track">
+            <article class="program-card">
+              <img class="program-art" src="https://images.ctfassets.net/ea2tosc1qg3k/7BnS0yNK6jewjIiJpJCHpa/2b2aeb47e8fc51939fb1ec9c41416e30/YoPRO_THE_PUSH_SITE_720x968_Estatico.jpg?w=1200&amp;h=1600&amp;q=90&amp;fm=webp" alt="Colagem de atletas e treinadores do programa The Push" loading="lazy" />
+              <div class="program-copy">
+                <div class="coach-list" aria-label="Especialistas do programa">
+                  <img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-2DPL0TtEgfhyplWDoGKKZD/d12485d94351015de3a85cb618b769cd/YoPRO_THE_PUSH_TAG__MICHEL_ARLINDO_500X500.jpg?w=160&amp;h=160&amp;q=90&amp;fm=webp" alt="Michel Arlindo" loading="lazy" />
+                  <span>Michel Arlindo <small>· Treino</small></span>
+                  <img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-5e9dG7Dis067iOs31frpxH/971dbab8c4b92d5de58a5ea70173207f/YoPRO_THE_PUSH_TAG__MA_LIMA_500X500.jpg?w=160&amp;h=160&amp;q=90&amp;fm=webp" alt="Ma Almeida" loading="lazy" />
+                  <span>Ma Almeida <small>· Treino</small></span>
+                  <img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-515KLZwb2sEDiaHFV5N4DK/314855e3a0072cd748982c3f006b32e2/YoPRO_THE_PUSH_TAG_EDUR_BARBOSA_500X500.jpg?w=160&amp;h=160&amp;q=90&amp;fm=webp" alt="Edu Barbosa" loading="lazy" />
+                  <span>Edu Barbosa <small>· Treino</small></span>
+                  <img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-2LiJouMb1ofobOExCAF2zJ/5d6b2b9fd022e1b03a4ec7f359e271e4/YoPRO_THE_PUSH_TAG__BETH_PEDOTE_500X500.jpg?w=160&amp;h=160&amp;q=90&amp;fm=webp" alt="Beth Pedote" loading="lazy" />
+                  <span>Beth Pedote <small>· Bem-estar</small></span>
+                  <img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-5oodrfZ6LxBlWqCrVjy05K/fbddeb6f738bba8d4c6837a01d2da9ef/YoPRO_THE_PUSH_TAG_BETINA_500X500.jpg?w=160&amp;h=160&amp;q=90&amp;fm=webp" alt="Betina Dantas" loading="lazy" />
+                  <span>Betina Dantas <small>· Treino</small></span>
+                  <img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-1GTKr7yoEjhhR7LiBdMuCd/7dbb516f782f1a188d61a7e1dbae998b/YP_Giselle_Santos_Tag_500x500_v2.jpg?w=160&amp;h=160&amp;q=90&amp;fm=webp" alt="Giselle Santos" loading="lazy" />
+                  <span>Giselle Santos <small>· Nutrição</small></span>
+                </div>
+                <h2>THE PUSH</h2>
+                <p>O programa que te inspira a manter o ritmo. Vem treinar com YOUGOURT!</p>
+                <a class="pill-button" href="https://www.yopro.com.br/programa-the-push/" target="_blank" rel="noreferrer">CONHEÇA O PROGRAMA</a>
+              </div>
+            </article>
+            <article class="program-card upgrade-card">
+              <img class="program-art" src="https://images.ctfassets.net/ea2tosc1qg3k/BR-3K31af2oKQjK6M9hoWhmyH/6d868b5d41f2f4f095e134ef7beb8e3e/UPGRADE_MOBILE.jpg?w=1200&amp;h=1600&amp;q=90&amp;fm=webp" alt="Colagem do programa The Upgrade" loading="lazy" />
+              <div class="program-copy">
+                <div class="coach-list compact-coaches">
+                  <img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-62vhFkVa2YzQdUoQEs5S43/d96b9ed089896d059c56ce7072b99b61/Fe.jpg?w=160&amp;h=160&amp;q=90&amp;fm=webp" alt="Fê Medeiros" loading="lazy" /><span>Fê Medeiros <small>· Treino &amp; Nutrição</small></span>
+                  <img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-06cYZn3g5YHE0xeLB1Ig3/aec2b342436e16a2bd76c6f8fb94ba3a/Manu.jpg?w=160&amp;h=160&amp;q=90&amp;fm=webp" alt="Manu Rangel" loading="lazy" /><span>Manu Rangel <small>· Nutrição &amp; Bem-estar</small></span>
+                </div>
+                <h2>THE UPGRADE</h2>
+                <p>Pequenos ajustes na rotina para te ajudar a alcançar seus objetivos.</p>
+                <a class="pill-button" href="https://www.yopro.com.br/program-page/" target="_blank" rel="noreferrer">CONHEÇA O PROGRAMA</a>
+              </div>
+            </article>
+          </div>
+        </div>
+        <button class="round-arrow program-next" type="button" aria-label="Próximo programa"><span>›</span></button>
+      </section>
+
+      <section class="editorial" id="conteudos" aria-label="Conteúdos de treino, bem-estar e nutrição">
+        <div id="editorial-rows"></div>
+      </section>
+
+      <section class="calculator" id="calculadora" aria-labelledby="calculator-title">
+        <div class="calculator-heading">
+          <h2 id="calculator-title">CALCULADORA DE PROTEÍNAS <button class="info-button" type="button" aria-label="Informações sobre a calculadora">i</button></h2>
+          <p>Quer saber a quantidade de proteínas recomendada pra você? Vamos lá!</p>
+        </div>
+        <form id="protein-form" novalidate>
+          <div class="calc-step is-active" data-step="0">
+            <label>IDADE<input name="age" type="number" min="14" max="100" value="27" required /><span>anos</span></label>
+            <label>GÊNERO<select name="gender"><option>Homem</option><option>Mulher</option><option>Outro</option><option>Prefiro não informar</option></select></label>
+            <label>PESO<input name="weight" type="number" min="30" max="300" value="70" required /><span>kg</span></label>
+          </div>
+          <div class="calc-step" data-step="1">
+            <label>TREINOS NA SEMANA<select name="frequency"><option>1 a 2 dias</option><option selected>3 a 4 dias</option><option>5 ou mais dias</option></select></label>
+            <label>DURAÇÃO DOS EXERCÍCIOS<select name="duration"><option>Até 30 minutos</option><option selected>De 30 a 60 minutos</option><option>Mais de 60 minutos</option></select></label>
+            <label>TIPO DE EXERCÍCIO<select name="exercise"><option>Resistência</option><option>Força</option><option>Combinado</option></select></label>
+          </div>
+          <div class="calc-step" data-step="2">
+            <label>OBJETIVO<select name="objective"><option>Melhorar resistência</option><option>Ganhar força</option><option>Bem-estar</option><option>Manter rotina</option></select></label>
+            <label>TIPO DE DIETA<select name="diet"><option>Sem restrição informada</option><option>Vegetariana</option><option>Vegana</option><option>Outra</option></select></label>
+          </div>
+          <div class="calc-result" aria-live="polite" hidden>
+            <strong>SEU PERFIL ESTÁ PRONTO</strong>
+            <p>Use estas informações como ponto de partida e converse com um nutricionista para definir uma recomendação adequada para você.</p>
+          </div>
+          <div class="calc-controls"><button class="calc-back" type="button" hidden>VOLTAR</button><button class="pill-button calc-next" type="submit">PRÓXIMO</button></div>
+        </form>
+      </section>
+
+      <section class="focused" aria-labelledby="focused-title">
+        <div class="body-art" aria-hidden="true">
+          <svg viewBox="0 0 600 600" role="presentation">
+            <defs><pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".72" fill="#fff" /></pattern></defs>
+            <g fill="url(#mesh)" stroke="#fff" stroke-width=".55" opacity=".96">
+              <circle cx="170" cy="92" r="28"/><path d="M151 119 135 155 113 227 124 263 137 255 144 218 157 181 158 282 134 363 130 463 144 486 158 479 164 392 177 326 191 392 197 477 212 487 226 465 220 361 195 282 198 183 218 224 226 257 240 265 248 233 225 153 204 120Z"/>
+              <circle cx="390" cy="95" r="26"/><path d="M370 120 348 153 331 220 339 253 352 258 362 222 376 185 376 280 351 356 347 458 361 480 375 473 382 388 394 325 408 388 415 474 430 483 443 460 437 356 414 280 416 183 431 221 439 255 453 259 461 229 440 155 418 121Z"/>
+            </g>
+          </svg>
+        </div>
+        <div class="focused-copy"><span>TREINOS FOCADOS</span><h2 id="focused-title">SELECIONE<br />SEU PERFIL</h2><a href="#calculadora" class="text-link">ENCONTRE SEU TREINO <b>↗</b></a></div>
+      </section>
+
+      <section class="portfolio" id="portfolio" aria-labelledby="portfolio-title">
+        <h2 id="portfolio-title">FULL PORTFOLIO</h2>
+        <a href="#comprar" aria-label="Conheça os produtos YOUGOURT">
+          <img src="assets/yougourt-product-lineup.svg" alt="Linha de produtos YOUGOURT" loading="lazy" />
+        </a>
+      </section>
+
+      <section class="retailers" id="comprar" aria-labelledby="retailers-title">
+        <h2 id="retailers-title">ONDE COMPRAR</h2>
+        <div class="retailer-grid">
+          <a href="https://mundodanone.com.br/search.html" aria-label="Comprar no Mundo Danone"><img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-65tqpuPSJzJMHfzl3iSQGA/e279d556f880bfd624203b7d6b7b099c/Mundo-Danone_Preferencial_Positiva.png?w=222&amp;h=80&amp;q=100&amp;fit=fill" alt="Mundo Danone" loading="lazy" /></a>
+          <a href="https://paodeacucar.com/especial/danone_linhayopro" aria-label="Comprar no Pão de Açúcar"><img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-0u5EQPhFh17BSIc0rutdX/8e6e09a1f4865739b76f346a9818e348/logomarca-pao-de-acucar.png?w=100&amp;h=80&amp;q=100&amp;fit=fill" alt="Pão de Açúcar" loading="lazy" /></a>
+          <a href="https://clubeextra.com.br/especial/danone_linhayopro" aria-label="Comprar no Extra"><img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-2BZNzWiilUqP5hDFrMORNH/4334736eca9c078240c08a70400ad935/logomarca-clube-extra.png?w=80&amp;h=80&amp;q=100&amp;fit=fill" alt="Clube Extra" loading="lazy" /></a>
+          <a href="https://mercado.carrefour.com.br/s" aria-label="Comprar no Carrefour"><img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-Ke66U3pyBJCgUz4NPmEEl/33a30aaa600afbc553e5f55c82c05f01/logomarca-carrefour.png?w=80&amp;h=80&amp;q=100&amp;fit=fill" alt="Carrefour" loading="lazy" /></a>
+          <a href="https://marche.com.br/search" aria-label="Comprar no St. Marche"><img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-2wJElseK1IwBOclkChdNPv/06c37996f82f3f16f46d6ac66be8f1eb/logo-stmarche.png?w=286&amp;h=80&amp;q=100&amp;fit=fill" alt="St. Marche" loading="lazy" /></a>
+          <a href="https://lista.mercadolivre.com.br/supermercado/yopro" aria-label="Comprar no Mercado Livre"><img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-EudG4n6YqJ3gwt1PQwm7Q/38fea8249265dfbacaf4e9bcaaf74cdb/logo-mercadolivre.png?w=180&amp;h=80&amp;q=100&amp;fit=fill" alt="Mercado Livre" loading="lazy" /></a>
+          <a href="https://www.amazon.com.br/stores/page/DDCD79F1-A084-4F0F-8DC9-232EECDA7B86" aria-label="Comprar na Amazon"><img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-5BFclqEPfvu51ephOQImqh/7b2bcad35ac6d3004800a249b0eff715/logo-amazon.png?w=180&amp;h=80&amp;q=100&amp;fit=fill" alt="Amazon" loading="lazy" /></a>
+          <a href="https://www.magazineluiza.com.br/busca/yopro/" aria-label="Comprar no Magalu"><img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-4XpYHR88sGXwUz8PJkknLP/e04fa3ed1914e17aad00d918129ce601/magalu.png?w=180&amp;h=80&amp;q=100&amp;fit=fill" alt="Magalu" loading="lazy" /></a>
+          <a href="https://sitemercado.com.br/comprar/yopro" aria-label="Comprar no Site Mercado"><img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-2PfqotZSau7MPZL6p9DVaB/d8b7341f019424de7319046fc7f61548/mercado.png?w=180&amp;h=80&amp;q=100&amp;fit=fill" alt="Site Mercado" loading="lazy" /></a>
+          <a href="https://www.drogariasaopaulo.com.br/saude-e-bem-estar/bebidas/bebida-lactea/danone" aria-label="Comprar na Drogaria São Paulo"><img src="https://images.ctfassets.net/ea2tosc1qg3k/3wdjRIKvHOOqQ4IWEwTNJ8/12d09d652803f8b23becd5385114f4f8/DrogaSP__1_.png?w=180&amp;h=80&amp;q=100&amp;fit=fill" alt="Drogaria São Paulo" loading="lazy" /></a>
+          <a href="https://www.drogaraia.com.br/search" aria-label="Comprar na Droga Raia"><img src="https://images.ctfassets.net/ea2tosc1qg3k/3qT45yY3UvNDj5Wp69luLm/7275cea5e662d8389f8d2aa14ff1baee/drogaraia__1_.png?w=180&amp;h=80&amp;q=100&amp;fit=fill" alt="Droga Raia" loading="lazy" /></a>
+          <a href="https://www.panvel.com/panvel/buscarProduto.do" aria-label="Comprar na Panvel"><img src="https://images.ctfassets.net/ea2tosc1qg3k/5SILqWyyhGwPzzlCIFX2Fv/ce877c5354f2100e2494f762cd988ae0/panvel__1_.jpg?w=180&amp;h=80&amp;q=100&amp;fit=fill" alt="Panvel" loading="lazy" /></a>
+          <a href="https://www.shopper.com.br/lojas/" aria-label="Comprar na Shopper"><img src="https://images.ctfassets.net/ea2tosc1qg3k/6DRelyJUsnRTIRan9AW0RQ/b1edc2e664b1b042dd85e77f53b92bd5/Shopper_Logo__270x120___1_.png?w=180&amp;h=80&amp;q=100&amp;fit=fill" alt="Shopper" loading="lazy" /></a>
+          <a href="https://soujusto.com.br/search" aria-label="Comprar no Justo"><img src="https://images.ctfassets.net/ea2tosc1qg3k/5hiKOzIQbzZUmqc7aT7dZq/49ba93abf3b53cb5d4d513c13f88f27d/Justo_Logo__270x120___1_.png?w=180&amp;h=80&amp;q=100&amp;fit=fill" alt="Justo" loading="lazy" /></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="sobre">
+      <div class="social-links">
+        <a href="https://www.instagram.com/yopro.br/" aria-label="Instagram YOUGOURT" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="dot" cx="17.6" cy="6.5" r=".8"/></svg></a>
+        <a href="https://www.youtube.com/yoprobrasil" aria-label="YouTube YOUGOURT" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 7.3a2.8 2.8 0 0 0-2-2C18.2 4.8 12 4.8 12 4.8s-6.2 0-8 .5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1.5 12 29 29 0 0 0 2 16.7a2.8 2.8 0 0 0 2 2c1.8.5 8 .5 8 .5s6.2 0 8-.5a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .5-4.7 29 29 0 0 0-.5-4.7Z"/><path class="play" d="m10 15.5 5-3.5-5-3.5Z"/></svg></a>
+      </div>
+      <nav class="footer-links" aria-label="Links do rodapé">
+        <a href="#inicio">HOME</a><a href="#portfolio">PRODUTOS</a><a href="https://www.yopro.com.br/faq/">FAQ</a>
+        <a href="https://www.yopro.com.br/termos-de-uso/">TERMOS DE USO</a><a href="https://www.danone.com/br/pt/legal-pages/privacy.html">AVISO DE PRIVACIDADE</a>
+        <a href="https://www.danone.com/br/pt/legal-pages/cookies-policy.html">POLÍTICA DE COOKIES</a><button type="button" class="cookie-settings">CONFIGURAÇÕES DE COOKIES</button>
+        <a href="#sobre">SOBRE NÓS</a><a href="https://www.danone.com/br/pt/legal-pages/legal-information.html">TERMOS LEGAIS</a>
+      </nav>
+      <div class="footer-meta"><span>© 2026 YOUGOURT - Todos os direitos reservados</span><span class="language"><img src="https://images.ctfassets.net/ea2tosc1qg3k/BR-u832gIvhRUF2QJVieNaLW/7af4b71779e79dbc5bd9945911051c1e/br-flag.png?w=32&amp;q=90&amp;fm=webp" alt="" /> Português</span></div>
+    </footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

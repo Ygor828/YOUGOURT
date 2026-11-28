@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1900 540" role="img" aria-labelledby="title desc">
+  <title id="title">Linha de produtos YOUGOURT</title>
+  <desc id="desc">Bebidas e potes de iogurte proteico em embalagens escuras com faixas coloridas.</desc>
+  <defs>
+    <linearGradient id="bottle" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#08090b"/><stop offset=".28" stop-color="#25272a"/><stop offset=".54" stop-color="#111214"/><stop offset=".82" stop-color="#08090b"/><stop offset="1" stop-color="#303236"/></linearGradient>
+    <linearGradient id="cap" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#36383b"/><stop offset="1" stop-color="#090a0c"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-20%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+    <symbol id="drink" viewBox="0 0 110 420">
+      <ellipse cx="55" cy="400" rx="48" ry="11" fill="#fff" opacity=".17" filter="url(#shadow)"/>
+      <rect x="33" y="8" width="44" height="45" rx="8" fill="url(#cap)" stroke="#444" stroke-width="2"/>
+      <path d="M36 50h38l6 34q23 22 24 52l-3 225q-1 27-28 30H36q-27-3-28-30L5 136q1-30 24-52z" fill="url(#bottle)" stroke="#515358" stroke-width="2"/>
+      <path d="M10 150h90v23H10z" fill="currentColor"/>
+      <path d="M11 180h88v136H11z" fill="#070809" opacity=".9"/>
+      <text x="54" y="298" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="900" letter-spacing="-.6" text-anchor="middle" transform="rotate(-90 54 298)">YOUGOURT</text>
+      <text x="55" y="339" fill="currentColor" font-family="Arial,sans-serif" font-size="9" font-weight="700" text-anchor="middle">PROTEÍNA</text>
+      <path d="M25 85h6v270h-6z" fill="#fff" opacity=".08"/>
+    </symbol>
+    <symbol id="cup" viewBox="0 0 130 250">
+      <ellipse cx="65" cy="236" rx="58" ry="9" fill="#fff" opacity=".16" filter="url(#shadow)"/>
+      <path d="M17 42h96l-9 166q-2 20-20 22H47q-18-2-20-22z" fill="url(#bottle)" stroke="#56585c" stroke-width="2"/>
+      <path d="M15 38h100v26H15z" fill="currentColor" stroke="#d5d5d5" stroke-width="2"/>
+      <path d="M27 100h76v62H27z" fill="#08090a"/>
+      <text x="65" y="126" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="900" text-anchor="middle">YOUGOURT</text>
+      <text x="65" y="147" fill="currentColor" font-family="Arial,sans-serif" font-size="9" font-weight="700" text-anchor="middle">PROTEÍNA</text>
+      <path d="M31 72h7v124h-7z" fill="#fff" opacity=".07"/>
+    </symbol>
+  </defs>
+  <g>
+    <use href="#drink" x="18" y="42" width="104" height="420" color="#f2a52c"/>
+    <use href="#drink" x="148" y="42" width="104" height="420" color="#ed2a70"/>
+    <use href="#drink" x="278" y="42" width="104" height="420" color="#f6d649"/>
+    <use href="#drink" x="408" y="42" width="104" height="420" color="#8ab942"/>
+    <use href="#drink" x="538" y="42" width="104" height="420" color="#f2a52c"/>
+    <use href="#drink" x="668" y="42" width="104" height="420" color="#bc3678"/>
+    <use href="#drink" x="798" y="42" width="104" height="420" color="#f6d649"/>
+    <use href="#drink" x="928" y="42" width="104" height="420" color="#20a8b2"/>
+    <use href="#drink" x="1058" y="42" width="104" height="420" color="#8ab942"/>
+    <use href="#drink" x="1188" y="42" width="104" height="420" color="#ed2a70"/>
+    <use href="#cup" x="1335" y="195" width="130" height="250" color="#ed2a70"/>
+    <use href="#cup" x="1478" y="195" width="130" height="250" color="#f6d649"/>
+    <use href="#cup" x="1621" y="195" width="130" height="250" color="#20a8b2"/>
+    <use href="#cup" x="1764" y="195" width="120" height="250" color="#8ab942"/>
+  </g>
+</svg>
